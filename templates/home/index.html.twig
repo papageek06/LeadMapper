@@ -1,0 +1,44 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+    <title>LeadMapper - Accueil</title>
+{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <div class="jumbotron">
+            <h1 class="display-4">Bienvenue sur LeadMapper</h1>
+            <p class="lead">La solution intelligente pour la gestion et le suivi de vos leads commerciaux.</p>
+            <hr class="my-4">
+            <p>Optimisez votre prospection commerciale grâce à notre outil de cartographie et de gestion des leads.</p>
+            <a class="btn btn-primary btn-lg" href="{{ path('app_services') }}" role="button">En savoir plus</a>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Cartographie</h5>
+                        <p class="card-text">Visualisez vos leads sur une carte interactive pour optimiser vos déplacements.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Gestion des leads</h5>
+                        <p class="card-text">Gérez efficacement vos prospects avec notre CRM intégré.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Planning</h5>
+                        <p class="card-text">Organisez vos rendez-vous et suivez vos activités commerciales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
